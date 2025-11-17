@@ -1,0 +1,44 @@
+# Core dependencies (tested with chatgnn conda environment)
+numpy==1.26.4
+scipy==1.10.1
+
+# PyTorch ecosystem (install separately based on your CUDA version)
+# Tested with PyTorch 2.0.1
+# For CUDA 11.8: pip install torch==2.0.1 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+# For CUDA 12.1: pip install torch==2.0.1 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# torch==2.0.1
+
+# PyTorch Geometric (install after PyTorch)
+# 
+# IMPORTANT: PyG and its dependencies must match your PyTorch and CUDA version!
+# 
+# Step 1: Check your PyTorch and CUDA version:
+#   python -c "import torch; print(f'PyTorch: {torch.__version__}'); print(f'CUDA available: {torch.cuda.is_available()}'); print(f'CUDA version: {torch.version.cuda if torch.cuda.is_available() else \"N/A\"}')"
+#
+# Step 2: Install PyG dependencies matching your PyTorch version:
+#   Replace <PYTORCH_VERSION> with your PyTorch version (e.g., 2.0.0, 2.0.1, 2.1.0, 2.2.0) 
+#   and <CUDA_VERSION> with your CUDA version (e.g., cu118, cu121, cpu):
+#   
+#   pip install pyg_lib torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-<PYTORCH_VERSION>+<CUDA_VERSION>.html
+#
+#   Find the correct wheel files at: https://data.pyg.org/whl/
+#
+# Step 3: Install PyTorch Geometric:
+#   pip install torch-geometric==2.3.0
+#
+# torch-geometric==2.3.0
+
+# Graph processing
+networkx==3.4.2
+
+# Machine learning utilities
+scikit-learn==1.7.2
+
+# Visualization
+matplotlib==3.10.6
+
+# Experiment tracking
+wandb==0.22.2
+
+# Utilities
+tqdm==4.66.2

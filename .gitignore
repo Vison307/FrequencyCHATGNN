@@ -1,0 +1,17 @@
+*.env
+__pycache__
+*.ipynb
+*.log
+jobs
+logs
+*.pth
+data
+.vscode
+output
+wandb
+chatgnn_env
+.ruff_cache
+models
+tmp*
+*.tmp
+*/__pycache__
