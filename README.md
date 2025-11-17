@@ -1,6 +1,6 @@
 # FrequencyCHATGNN
 
-An implementation a Graph Neural Network model that combines multi-frequency channel grouping-based attention strategy and intra-node contrastive learning into CHATGNN.
+An implementation of a Graph Neural Network model that combines multi-frequency channel grouping-based attention strategy and intra-node contrastive learning into CHATGNN.
 
 Tested on:
 - Ubuntu 22.04 LTS
